@@ -21,7 +21,6 @@ This repo is the submission for the [Solana Frontier Hackathon](https://colosseu
 |---|---|
 | Demo video (90s) | _published with submission_ |
 | Live demo | _`https://plumb-dashboard.vercel.app/`_ |
-| Track | Grand Champion + Cohort 5 |
 
 ---
 
@@ -54,7 +53,7 @@ What Plumb would have **surfaced** on the actual Drift pre-sign tx: first-IX `Ad
 
 ## What ships in the MVP
 
-Three features. Nothing else until after May 11.
+Three features.
 
 ### 1. Durable-nonce decoder + admin-action flag
 Detects pre-signed transactions, surfaces the replay window in plain English, flags owner-mismatched nonce accounts (the staged-account pattern), and classifies Squads admin actions (member set, threshold change, vault transfer).
@@ -164,7 +163,7 @@ One Plumb-issuer keypair signs all attestations; the issuer pubkey is published 
 ## Built on
 
 - [**Squads V4**](https://github.com/Squads-Protocol/v4) — multisig program. Plumb decodes `vault_transaction_execute`, `config_transaction_execute`, and the proposal lifecycle.
-- [**Surfpool**](https://docs.surfpool.run) — mainnet-fork simulation engine (Heavy Duty Builders sponsor lane). State-projected simulation runs here.
+- [**Surfpool**](https://docs.surfpool.run) — mainnet-fork simulation engine. State-projected simulation runs here.
 - [**Solana Attestation Service**](https://attest.solana.com) — forensic approval-receipt trail.
 - [**Helius**](https://www.helius.dev) — dedicated RPC.
 - [**WXT**](https://wxt.dev) — Manifest V3 extension framework.
@@ -175,12 +174,11 @@ One Plumb-issuer keypair signs all attestations; the issuer pubkey is published 
 
 ## Honesty constraints
 
-We pin these to the README on purpose, so judges and readers can hold us to them:
+We pin these to the README on purpose, so readers can hold us to them:
 
 - Plumb is **read-only at the signer interface**. It never modifies a user's transaction. The signer clicks Approve in their wallet.
 - We **never claim Plumb would have caught Drift specifically**. We claim Plumb would have *surfaced the warning signs* the signers missed.
 - The demo voiceover line *"Plumb caught it before approval"* refers to the on-screen synthetic upgrade fixture — accurate as scripted, not a Drift claim.
-- The integrations wall on the end card shows only logos for protocols that have publicly confirmed; everything else is a placeholder.
 
 ---
 
